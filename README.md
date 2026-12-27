@@ -1,6 +1,6 @@
 # Hi, I'm Amir Zarei
 
-Front-end developer from Shiraz, Iran, with a degree in computer engineering. I work on IT and website support at iSport and build websites with React, WordPress and Laravel.
+Front-end developer from Shiraz, Iran, with a degree in computer engineering. I work on IT and website support at iSport and build websites with React, WordPress and PHP.
 
 ## Work
 
